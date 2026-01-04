@@ -22,7 +22,7 @@ Add to your Claude Desktop configuration (`claude_desktop_config.json`):
   "mcpServers": {
     "Proto-Blocks MCP": {
       "command": "npx",
-      "args": ["-y", "@gustavogomez092/proto-blocks-mcp"]
+      "args": ["-y", "github:GustavoGomez092/proto-blocks-mcp"]
     }
   }
 }
